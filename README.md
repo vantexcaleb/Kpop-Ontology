@@ -55,11 +55,12 @@ As propriedades estabelecem os atributos e as relações entre as entidades, per
 *   `managedBy` / `manages` (Gerenciado por Agência / Agência que gerencia)
 *   `holdsPosition` (Membro que detém uma Posição no Grupo)
 
-## 🚀 Como Utilizar / Consultar a Ontologia
+##  Como Utilizar / Consultar a Ontologia
 
 A ontologia está disponível no formato OWL (.owl), que pode ser aberto e explorado em qualquer editor de ontologias compatível com OWL (e.g., Protégé).
 
 Para realizar consultas, pode-se utilizar a linguagem **SPARQL**. 
+
 **Listar todos os Boy Groups:**
 ```sparql
 
